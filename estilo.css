@@ -1,0 +1,23 @@
+body {
+  background: #f0f2f5;
+  text-align: center;
+  margin-top: 100px;
+  font-family: Arial, sans-serif;
+  transform: scale(1.5);
+}
+
+button {
+  background-color: #3700ff;
+  color: rgb(162, 167, 254);
+  padding: 12px 24px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #000000;
+  transform: scale(1.05);
+}
